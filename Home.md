@@ -16,4 +16,5 @@ This Maven repository compares the timings on various operations of the NM Dev a
 
 1. Copy the `record` folder in the `benchmark` directory to `benchmark\src\main\webapp`. This data will be used to generate the plots.
 2. Start a local web server- Open a `terminal` in this `benchmark\src\main\webapp` directory. Enter the command `python -m http.server`.
-3. Open a web browser. Enter the URL: `http://localhost:8000/benchmark_chart.html`. This should give a webpage with all the comparison plots.
+3. Open a web browser. Enter the URL: `http://localhost:8000/benchmark_chart.html?category=linearalgebra`. This should give a webpage with all the comparison plots.
+
